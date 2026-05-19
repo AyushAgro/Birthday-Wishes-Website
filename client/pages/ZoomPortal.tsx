@@ -1,0 +1,15 @@
+import { createPortal } from 'react-dom';
+import { ReactNode, useEffect, useState } from 'react';
+
+export default function ZoomPortal({ children }: { children: ReactNode }) {
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => setMounted(true), []);
+  
+  if (!mounted) return null;
+
+  const portalTarget = document.getElementById('zoom-portal');
+  if (!portalTarget) return null;
+
+  return createPortal(children, portalTarget);
+}
