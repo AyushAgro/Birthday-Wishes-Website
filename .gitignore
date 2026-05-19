@@ -1,0 +1,11 @@
+.config/
+node_modules/
+dist/
+.DS_Store
+
+# Never commit personal media — use placeholders in public/ for the repo
+public/*
+!public/placeholder.svg
+!public/placeholder.mp4
+!public/robots.txt
+!public/favicon.ico
