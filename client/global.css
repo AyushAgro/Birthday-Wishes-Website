@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Caveat:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * Tailwind CSS theme
+   * tailwind.config.ts expects the following color variables to be expressed as HSL values.
+   * A different format will require also updating the theme in tailwind.config.ts.
+  */
+  :root {
+    /* Romantic Pastel Theme */
+    --background: 350 100% 98%;
+    --foreground: 340 15% 25%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 340 15% 25%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 340 15% 25%;
+
+    --primary: 320 50% 75%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 310 25% 92%;
+    --secondary-foreground: 340 15% 25%;
+
+    --muted: 320 20% 95%;
+    --muted-foreground: 340 10% 50%;
+
+    --accent: 280 40% 88%;
+    --accent-foreground: 340 15% 25%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 320 30% 90%;
+    --input: 320 30% 90%;
+    --ring: 320 50% 75%;
+
+    --radius: 1rem;
+
+    /* Custom romantic colors */
+    --pink-dream: 340 80% 85%;
+    --lilac-soft: 280 50% 88%;
+    --mint-fresh: 160 40% 85%;
+    --sky-light: 200 70% 88%;
+    --cream-warm: 40 50% 95%;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Romantic Dark Theme */
+    --background: 340 30% 8%;
+    --foreground: 320 30% 95%;
+
+    --card: 340 25% 12%;
+    --card-foreground: 320 30% 95%;
+
+    --popover: 340 25% 12%;
+    --popover-foreground: 320 30% 95%;
+
+    --primary: 320 60% 65%;
+    --primary-foreground: 340 30% 8%;
+
+    --secondary: 340 20% 15%;
+    --secondary-foreground: 320 30% 95%;
+
+    --muted: 340 20% 15%;
+    --muted-foreground: 320 15% 70%;
+
+    --accent: 280 35% 25%;
+    --accent-foreground: 320 30% 95%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 340 20% 20%;
+    --input: 340 20% 20%;
+    --ring: 320 60% 65%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer utilities {
+  @keyframes scroll-horizontal {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-33.333%);
+    }
+  }
+
+  .animate-scroll-horizontal {
+    animation: scroll-horizontal var(--scroll-speed, 40s) linear infinite;
+    animation-fill-mode: both;
+  }
+
+  .bg-gradient-radial {
+    background: radial-gradient(circle, var(--tw-gradient-stops));
+  }
+}
